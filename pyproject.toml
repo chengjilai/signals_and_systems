@@ -1,0 +1,9 @@
+[project]
+name = "signals-and-systems"
+version = "0.1.0"
+description = ""
+readme = ""
+requires-python = ">=3.15"
+dependencies = [
+    "sympy>=1.14.0",
+]
